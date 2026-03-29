@@ -9,16 +9,14 @@ import com.example.fipe_api_java.models.Data;
 import java.util.Optional;
 import com.example.fipe_api_java.models.Models;
 import com.example.fipe_api_java.models.Vehicle;
-import java.util.stream.Collectors;
-import java.util.stream.Stream;
 
 public class Menu {
     final String URL_BASE = "https://parallelum.com.br/fipe/api/v1/";
     RequestApi requestApi = new RequestApi();
     ConvertData ConvertData = new ConvertData();
+    Scanner scanner = new Scanner(System.in);
 
     public void showMenu() {
-        Scanner scanner = new Scanner(System.in);
         while (true) {
             String url = URL_BASE;
             System.out.println("1 - Carros");
